@@ -53,6 +53,8 @@ from google.antigravity import LocalAgentConfig
 from google.antigravity import types
 from google.antigravity.hooks import hooks
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------------------------
 # Simulated tools — intentionally simple to highlight hook behavior
 # ---------------------------------------------------------------------------
